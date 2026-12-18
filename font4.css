@@ -311,7 +311,7 @@
 }
 
 p {
-    font-family: 'EncryptedFont', sans-serif;
+    /*font-family: 'EncryptedFont', sans-serif; */
     font-weight: 500 !important;
     white-space: pre-wrap;
 
